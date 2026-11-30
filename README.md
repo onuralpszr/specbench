@@ -19,12 +19,29 @@ For every `(model, speculator, capability, draft_n_max)` run:
 
 Requires **`llama.cpp`** (`llama serve` or `llama-server` on `PATH`), **Python 3.11+**, and [`uv`](https://docs.astral.sh/uv/).
 
+Install the `specbench` CLI in one line:
+
+```bash
+uv tool install speculation-benchmark
+hf auth login  # needed for gated models or pushing results to the Hub
+```
+
+Or install the latest version from GitHub, or run it once without installing:
+
+```bash
+uv tool install git+https://github.com/merveenoyan/specbench.git
+uvx --from speculation-benchmark specbench --help
+```
+
+For development, clone the repo and use `uv sync`:
+
 ```bash
 git clone https://github.com/merveenoyan/specbench.git
 cd specbench
 uv sync
-hf auth login  # needed for gated models or pushing results to the Hub
 ```
+
+> When installed with `uv tool install`, drop the `uv run` prefix from the commands below and call `specbench` directly.
 
 ## Quick Start
 
