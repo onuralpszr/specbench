@@ -4,6 +4,8 @@ Benchmark **speculative decoding** in [`llama.cpp`](https://github.com/ggml-org/
 
 https://github.com/user-attachments/assets/a4938c9c-aaa2-473a-b60a-425375d0d960
 
+> Video file: [`assets/specbench-intro.mp4`](./assets/specbench-intro.mp4)
+
 ![Muse-Glimmer-30B speculative decoding benchmark dashboard](./assets/muse-glimmer-30b-dashboard.png)
 
 ## What It Measures
