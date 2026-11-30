@@ -23,12 +23,19 @@ Install the `specbench` CLI in one line:
 
 ```bash
 uv tool install speculation-benchmark
+hf auth login  # needed for gated models or pushing results to the Hub
 ```
 
-Or install the latest version from GitHub, or run it once without installing:
+Or install the latest version from GitHub:
 
 ```bash
 uv tool install git+https://github.com/merveenoyan/specbench.git
+hf auth login  # needed for gated models or pushing results to the Hub
+```
+
+Or run it once without installing:
+
+```bash
 uvx --from speculation-benchmark specbench --help
 ```
 
@@ -38,12 +45,7 @@ For development, clone the repo and use `uv sync`:
 git clone https://github.com/merveenoyan/specbench.git
 cd specbench
 uv sync
-```
-
-Then log in to Hugging Face (needed for gated models or pushing results to the Hub):
-
-```bash
-hf auth login
+hf auth login  # needed for gated models or pushing results to the Hub
 ```
 
 > When installed with `uv tool install`, drop the `uv run` prefix from the commands below and call `specbench` directly.
