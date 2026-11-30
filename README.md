@@ -4,10 +4,9 @@ A lightweight CLI and Python tool for benchmarking **speculative decoding** in [
 
 `specbench` sweeps across draft token counts (`--spec-draft-n-max`) and task capabilities (**coding**, **multimodal**, **knowledge work**, or your own custom prompt suites), measures token acceptance rates, throughput speedup, and extra GPU memory overhead, and publishes clean, appendable results to a Hugging Face Hub dataset for you to visualize and check the best setup to get ultimate speed-up.
 
-![Intro](./specbench-intro.mp4)
+https://github.com/user-attachments/assets/a4938c9c-aaa2-473a-b60a-425375d0d960
 
 ![Example Visualized Report](./assets/muse-glimmer-30b-dashboard.png)
-
 
 ## What It Measures
 
